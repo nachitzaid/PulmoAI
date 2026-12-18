@@ -4,6 +4,16 @@ Application universitaire de classification multi-étiquette de radiographies th
 
 ## Ouvrir le projet
 
+Pour retrouver la version à trois classes, télécharger les [archives publiques](https://github.com/nachitzaid/PulmoAI/releases/tag/donnees-v1) depuis la racine du dépôt cloné avec Python 3.10 ou supérieur.
+
+```console
+python restaurer.py
+```
+
+Le script vérifie les empreintes SHA-256 et conserve les ZIP dans `.work/telechargements` pour la reprise. Prévoir 5 Go libres. Si un lot est temporairement indisponible, relancer la commande ultérieurement. Une fois ressources.zip extrait, on peut aussi récupérer les 5 500 PNG directement depuis le miroir NIH avec `python download_nih.py --limit 5500 --seed 42` après installation de Pillow.
+
+Les données proviennent du [NIH Clinical Center](https://nihcc.app.box.com/v/ChestXray-NIHCC). Voir [la référence scientifique et le contenu des archives](DONNEES.md).
+
 Dans VS Code, ouvrir [PulmoAI.code-workspace](PulmoAI.code-workspace). Pour lancer l’application sous Windows, double-cliquer sur [run_app.bat](run_app.bat).
 
 ## Retrouver les fichiers
