@@ -1,0 +1,5 @@
+-r cxr_app/requirements.txt
+scikit-learn
+nbformat
+nbclient
+ipykernel

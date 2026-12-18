@@ -1,0 +1,8 @@
+streamlit
+altair
+tensorflow
+pillow
+scipy
+matplotlib
+pandas
+numpy

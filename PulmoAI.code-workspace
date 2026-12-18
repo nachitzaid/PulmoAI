@@ -1,0 +1,8 @@
+{
+    "folders": [{"name": "PulmoAI", "path": "."}],
+    "settings": {
+        "python.defaultInterpreterPath": "${workspaceFolder}/.venv-app/Scripts/python.exe",
+        "files.exclude": {"**/__pycache__": true, ".venv-app": true},
+        "search.exclude": {"data/NIH/images": true, "archives": true}
+    }
+}

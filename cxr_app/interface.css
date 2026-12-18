@@ -1,0 +1,46 @@
+.stApp{background:#f5f8fa;color:#112e42}
+header[data-testid=stHeader]{display:none}
+.stMainBlockContainer{max-width:1190px;padding:0 4% 3rem}
+.st-key-navbar{padding:20px 0 18px;margin-bottom:10px;border-bottom:1px solid #dfe7eb}
+.brand{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:800;letter-spacing:-1px}
+.st-key-navbar [role=radiogroup]{justify-content:flex-end;gap:6px}
+.st-key-navbar [role=radiogroup] label{margin:0;padding:10px 15px;border-radius:10px;color:#476072}
+.st-key-navbar label>span+div>div:first-child:not([data-testid]){display:none}
+.st-key-navbar label:focus-within{outline:2px solid #079684}
+.st-key-navbar label:has(input:checked),.st-key-navbar label:hover{background:#d9f2ee;color:#006b63}
+.st-key-navbar label p{font-weight:600;font-size:14px}
+.st-key-hero{padding:42px 5%;border-radius:24px;background:linear-gradient(90deg,#092338 0%,#0b3046 57%,#0a364d44 78%,#08283dbb),url(data:image/png;base64,SCAN_DATA) right center/43% auto no-repeat,#10435a;background-blend-mode:normal,luminosity,normal;overflow:hidden}
+.st-key-hero h1{font-size:clamp(34px,4vw,53px);color:white;line-height:1.06;letter-spacing:-1.9px;max-width:58%;padding:0}
+.st-key-hero p{color:#d1e4ed;max-width:470px}
+.st-key-hero button{background:transparent;border:1px solid #80a1ad;padding:10px 18px}
+.st-key-hero button p{color:white;font-weight:600}
+.st-key-hero button[kind=primary]{background:#65edcf;border-color:#65edcf;color:#072637}
+.st-key-hero button[kind=primary] p{color:#072637}
+.st-key-hero button:hover{filter:brightness(1.12);border-color:white}
+.eyebrow{color:#73eed4;font-size:11px;font-weight:bold;letter-spacing:2px}
+h1,h3{letter-spacing:-.7px;color:#102c41}
+h3{font-size:22px;padding-bottom:0}
+[data-testid=stMetric], [data-testid=stVerticalBlockBorderWrapper], [data-testid=stExpander]{background:white;border-radius:16px;border-color:#dce6ea}
+[data-testid=stMetricValue]{font-weight:700;font-size:clamp(21px,2vw,30px);color:#10344a}
+[data-testid=stMetricLabel]{color:#536977}
+.stButton button,.stDownloadButton button{border-radius:10px}
+.auc{display:grid;grid-template-columns: minmax(145px,23%) 1fr 55px;gap:12px;align-items:center;font-size:14px}
+.auc progress{width:100%;height:11px;accent-color:#008b80}
+.pulmo-card{background:#dff5ef;padding:22px;border-radius:16px;border-left:5px solid #007f74}
+.pulmo-value{font-size:26px;font-weight:bold;color:#00645e}
+@media(max-width:850px){
+.st-key-hero{background:#0c3247;padding:28px}
+.st-key-hero h1{max-width:100%;font-size:34px}
+.st-key-navbar [role=radiogroup]{justify-content:flex-start;gap:0}
+.st-key-navbar [role=radiogroup] label{padding:7px}
+}
+.matrix{overflow-x:auto;background:white;border:1px solid #d4e2e7;border-radius:16px}
+.matrix table{width:100%;min-width:490px;border-collapse:collapse;font-size:14px}
+.matrix caption{text-align:left;padding:16px 20px;font-size:18px;font-weight:700;color:#10344a;caption-side:top}
+.matrix table :is(th,td){text-align:center;padding:12px;border:1px solid #dce6ea}
+.matrix table th:first-child{text-align:left;padding-left:18px}
+.matrix thead{background:#10344a;color:white}
+.matrix tfoot{background:#edf3f6;font-weight:700}
+.matrix .match{background:#dff6ef;color:#005948}
+.matrix .miss{background:#fff0df;color:#893e0a}
+.matrix td b{display:block;font-size:24px}
